@@ -1,0 +1,176 @@
+name,generic_name,brand,manufacturer,category,mrp,selling_price,stock_quantity,unit,gst_percent,image_url
+Paracetamol 500mg,Paracetamol,Calpol,GSK,Tablets,25,22,200,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Paracetamol 650mg,Paracetamol,Dolo 650,Micro Labs,Tablets,30,27,150,strip,5,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Ibuprofen 400mg,Ibuprofen,Brufen,Abbott,Tablets,35,32,120,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Aspirin 75mg,Aspirin,Ecosprin,USV,Tablets,28,25,100,strip,5,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Metformin 500mg,Metformin,Glycomet,USV,Tablets,45,40,80,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Metformin 1000mg,Metformin,Glycomet GP,USV,Tablets,65,58,60,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Atorvastatin 10mg,Atorvastatin,Atorva,Zydus,Tablets,85,76,90,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Atorvastatin 20mg,Atorvastatin,Lipitor,Pfizer,Tablets,120,108,70,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Amlodipine 5mg,Amlodipine,Amlokind,Mankind,Tablets,42,38,110,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Amlodipine 10mg,Amlodipine,Norvasc,Pfizer,Tablets,68,61,80,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Telmisartan 40mg,Telmisartan,Telma,Glenmark,Tablets,95,86,75,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Telmisartan 80mg,Telmisartan,Telma H,Glenmark,Tablets,135,122,55,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Pantoprazole 40mg,Pantoprazole,Pan 40,Alkem,Tablets,55,50,130,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Omeprazole 20mg,Omeprazole,Omez,Dr Reddy's,Capsules,38,34,120,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Rabeprazole 20mg,Rabeprazole,Razo,Sun Pharma,Tablets,65,58,90,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Domperidone 10mg,Domperidone,Domstal,Torrent,Tablets,32,29,100,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Ondansetron 4mg,Ondansetron,Emeset,Cipla,Tablets,48,43,80,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Ranitidine 150mg,Ranitidine,Zinetac,GSK,Tablets,22,20,150,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Cetirizine 10mg,Cetirizine,Cetzine,Cipla,Tablets,18,16,200,strip,5,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Loratadine 10mg,Loratadine,Lorfast,Sun Pharma,Tablets,25,22,180,strip,5,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Fexofenadine 120mg,Fexofenadine,Allegra,Sanofi,Tablets,85,76,70,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Montelukast 10mg,Montelukast,Montair,Cipla,Tablets,120,108,60,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Levocetrizine 5mg,Levocetirizine,Levocet,Lupin,Tablets,28,25,160,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Azithromycin 500mg,Azithromycin,Azithral,Alembic,Tablets,95,85,80,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Amoxicillin 500mg,Amoxicillin,Mox,Ranbaxy,Capsules,65,58,100,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Amoxicillin 250mg,Amoxicillin,Novamox,Cipla,Capsules,45,40,120,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Ciprofloxacin 500mg,Ciprofloxacin,Ciplox,Cipla,Tablets,55,50,90,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Doxycycline 100mg,Doxycycline,Doxt,Sun Pharma,Capsules,48,43,70,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Metronidazole 400mg,Metronidazole,Flagyl,Abbott,Tablets,25,22,130,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Cefixime 200mg,Cefixime,Zifi,FDC,Capsules,120,108,60,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Ceftriaxone 1g,Ceftriaxone,Monocef,Aristo,Injections,180,162,30,vial,12,https://images.unsplash.com/photo-1579154204601-01588f351e67?w=400&q=80&auto=format&fit=crop
+Ampicillin 500mg,Ampicillin,Ampilox,Cipla,Capsules,55,50,80,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Levofloxacin 500mg,Levofloxacin,Levoflox,Lupin,Tablets,95,86,70,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Clindamycin 300mg,Clindamycin,Dalacin,Pfizer,Capsules,145,130,40,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Trimethoprim 160mg,Co-trimoxazole,Bactrim,Roche,Tablets,32,29,100,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Diclofenac 50mg,Diclofenac,Voveran,Novartis,Tablets,38,34,120,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Diclofenac Gel 30g,Diclofenac,Volini,Sun Pharma,Creams & Ointments,85,76,60,tube,12,https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&q=80&auto=format&fit=crop
+Aceclofenac 100mg,Aceclofenac,Hifenac,Intas,Tablets,45,40,100,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Tramadol 50mg,Tramadol,Contramal,Zydus,Capsules,65,58,50,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Pregabalin 75mg,Pregabalin,Lyrica,Pfizer,Capsules,185,167,40,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Gabapentin 300mg,Gabapentin,Gabapin,Intas,Capsules,95,86,55,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Alprazolam 0.25mg,Alprazolam,Alprax,Torrent,Tablets,28,25,60,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Clonazepam 0.5mg,Clonazepam,Rivotril,Roche,Tablets,32,29,55,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Escitalopram 10mg,Escitalopram,Nexito,Sun Pharma,Tablets,65,58,70,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Sertraline 50mg,Sertraline,Zoloft,Pfizer,Tablets,85,76,60,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Amitriptyline 25mg,Amitriptyline,Tryptomer,Merind,Tablets,22,20,80,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Metoprolol 25mg,Metoprolol,Met XL,Cipla,Tablets,42,38,90,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Atenolol 50mg,Atenolol,Tenormin,AstraZeneca,Tablets,35,32,100,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Ramipril 5mg,Ramipril,Cardace,Sanofi,Tablets,65,58,80,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Losartan 50mg,Losartan,Losar,Cipla,Tablets,55,50,90,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Furosemide 40mg,Furosemide,Lasix,Sanofi,Tablets,18,16,120,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Spironolactone 25mg,Spironolactone,Aldactone,Pfizer,Tablets,38,34,80,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Digoxin 0.25mg,Digoxin,Lanoxin,GSK,Tablets,22,20,60,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Warfarin 5mg,Warfarin,Warf,Cipla,Tablets,45,40,50,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Clopidogrel 75mg,Clopidogrel,Plavix,Sanofi,Tablets,85,76,70,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Aspirin 150mg,Aspirin,Ecosprin 150,USV,Tablets,32,29,100,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Insulin Glargine,Insulin Glargine,Lantus,Sanofi,Injections,850,765,20,vial,12,https://images.unsplash.com/photo-1579154204601-01588f351e67?w=400&q=80&auto=format&fit=crop
+Insulin Regular,Insulin Regular,Actrapid,Novo Nordisk,Injections,320,288,25,vial,12,https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=400&q=80&auto=format&fit=crop
+Glimepiride 1mg,Glimepiride,Amaryl,Sanofi,Tablets,55,50,80,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Sitagliptin 50mg,Sitagliptin,Januvia,MSD,Tablets,245,220,40,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Levothyroxine 50mcg,Levothyroxine,Thyronorm,Abbott,Tablets,38,34,100,strip,5,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Levothyroxine 100mcg,Levothyroxine,Eltroxin,GSK,Tablets,52,47,80,strip,5,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Prednisolone 5mg,Prednisolone,Wysolone,Pfizer,Tablets,18,16,120,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Dexamethasone 0.5mg,Dexamethasone,Dexona,Zydus,Tablets,12,11,150,strip,5,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Hydrocortisone Cream,Hydrocortisone,Locoid,Astellas,Creams & Ointments,65,58,50,tube,12,https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&q=80&auto=format&fit=crop
+Betamethasone Cream,Betamethasone,Betnovate,GSK,Creams & Ointments,75,68,45,tube,12,https://images.unsplash.com/photo-1556228841-a3c527ebefe5?w=400&q=80&auto=format&fit=crop
+Clotrimazole Cream,Clotrimazole,Candid,Glenmark,Creams & Ointments,55,50,60,tube,12,https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&q=80&auto=format&fit=crop
+Fluconazole 150mg,Fluconazole,Flucos,Cipla,Capsules,45,40,80,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Terbinafine 250mg,Terbinafine,Terbicip,Cipla,Tablets,120,108,50,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Albendazole 400mg,Albendazole,Zentel,GSK,Tablets,22,20,100,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Mebendazole 100mg,Mebendazole,Mebex,Cipla,Tablets,18,16,120,strip,5,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Ranitidine Syrup,Ranitidine,Zinetac,GSK,Syrups,65,58,40,bottle,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Amoxicillin Syrup,Amoxicillin,Moxclav,Ranbaxy,Syrups,85,76,35,bottle,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Paracetamol Syrup,Paracetamol,Calpol,GSK,Syrups,42,38,80,bottle,5,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Ibuprofen Syrup,Ibuprofen,Brufen,Abbott,Syrups,55,50,60,bottle,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Cetirizine Syrup,Cetirizine,Cetzine,Cipla,Syrups,48,43,70,bottle,5,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Domperidone Syrup,Domperidone,Domstal,Torrent,Syrups,55,50,55,bottle,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Azithromycin Syrup,Azithromycin,Azithral,Alembic,Syrups,95,86,30,bottle,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Cough Syrup Benadryl,Diphenhydramine,Benadryl,J&J,Syrups,120,108,50,bottle,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Honitus Cough Syrup,Honey & Tulsi,Honitus,Dabur,Syrups,95,85,45,bottle,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Alex Cough Syrup,Dextromethorphan,Alex,Glenmark,Syrups,110,99,40,bottle,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Grilinctus Syrup,Bromhexine,Grilinctus,German Remedies,Syrups,85,76,45,bottle,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Vitamin C 500mg,Ascorbic Acid,Limcee,Abbott,Tablets,38,34,150,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Vitamin D3 60000IU,Cholecalciferol,Calcirol,Cadila,Capsules,85,76,60,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Calcium 500mg,Calcium Carbonate,Shelcal,Elder,Tablets,65,58,80,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Zinc 50mg,Zinc Sulphate,Zincovit,Apex,Tablets,55,50,90,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Multivitamin,Multivitamin,Supradyn,Bayer,Tablets,120,108,100,strip,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Iron + Folic Acid,Ferrous Sulphate,Fefol,GSK,Capsules,45,40,120,strip,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+B-Complex,B Vitamins,Becosules,Pfizer,Capsules,38,34,150,strip,5,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Fish Oil 1000mg,Omega-3,Scott's,GSK,Capsules,245,220,50,bottle,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Protein Powder Vanilla,Whey Protein,Ensure,Abbott,Supplements,850,765,15,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Protein Powder Chocolate,Whey Protein,Pediasure,Abbott,Supplements,750,675,15,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Glucon-D Orange,Glucose,Glucon-D,Heinz,Supplements,95,85,30,box,5,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+ORS Sachet,Oral Rehydration Salts,Electral,FDC,Supplements,8,7,500,sachet,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Glucose IV 500ml,Dextrose,Dextrose,Baxter,Injections,55,50,20,bottle,5,https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=400&q=80&auto=format&fit=crop
+Normal Saline 500ml,Sodium Chloride,NS,Baxter,Injections,45,40,20,bottle,5,https://images.unsplash.com/photo-1579154204601-01588f351e67?w=400&q=80&auto=format&fit=crop
+Dettol 500ml,Chloroxylenol,Dettol,Reckitt,Personal Care,185,167,30,bottle,18,https://images.unsplash.com/photo-1584017911766-d2d2d7e0c85a?w=400&q=80&auto=format&fit=crop
+Savlon 500ml,Chlorhexidine,Savlon,J&J,Personal Care,165,148,25,bottle,18,https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80&auto=format&fit=crop
+Betadine 100ml,Povidone Iodine,Betadine,Win-Medicare,Personal Care,85,76,40,bottle,12,https://images.unsplash.com/photo-1584017911766-d2d2d7e0c85a?w=400&q=80&auto=format&fit=crop
+Burnol Cream,Silver Sulphadiazine,Burnol,German Remedies,Creams & Ointments,45,40,50,tube,12,https://images.unsplash.com/photo-1556228841-a3c527ebefe5?w=400&q=80&auto=format&fit=crop
+Soframycin Cream,Framycetin,Soframycin,Roussel,Creams & Ointments,65,58,45,tube,12,https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&q=80&auto=format&fit=crop
+Neosporin Cream,Neomycin,Neosporin,J&J,Creams & Ointments,55,50,40,tube,12,https://images.unsplash.com/photo-1556228841-a3c527ebefe5?w=400&q=80&auto=format&fit=crop
+Band Aid Box,Adhesive Bandage,Band-Aid,J&J,Healthcare Devices,95,85,50,box,18,https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&q=80&auto=format&fit=crop
+Cotton 100g,Absorbent Cotton,Medicare,Surgicare,Personal Care,45,40,80,pack,5,https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80&auto=format&fit=crop
+Crepe Bandage 4inch,Crepe Bandage,Elastocrepe,BSN Medical,Healthcare Devices,55,50,60,piece,12,https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&q=80&auto=format&fit=crop
+Thermometer Digital,Digital Thermometer,Dr. Morepen,Morepen,Healthcare Devices,195,175,25,piece,18,https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80&auto=format&fit=crop
+BP Monitor,Blood Pressure Monitor,BPOne,Omron,Healthcare Devices,1850,1665,10,piece,18,https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80&auto=format&fit=crop
+Glucometer,Blood Glucose Monitor,AccuChek,Roche,Healthcare Devices,950,855,8,piece,18,https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&q=80&auto=format&fit=crop
+Glucometer Strips 50,Test Strips,AccuChek,Roche,Healthcare Devices,650,585,20,box,12,https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80&auto=format&fit=crop
+Nebulizer,Mesh Nebulizer,Omron,Omron,Healthcare Devices,2500,2250,5,piece,18,https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&q=80&auto=format&fit=crop
+Pulse Oximeter,SpO2 Monitor,Dr. Oxycare,Niscomed,Healthcare Devices,850,765,12,piece,18,https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80&auto=format&fit=crop
+Heating Pad,Electric Heating Pad,Healthgenie,Healthgenie,Healthcare Devices,595,536,8,piece,18,https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&q=80&auto=format&fit=crop
+Ice Pack,Reusable Ice Pack,Flamingo,Flamingo,Healthcare Devices,185,167,15,piece,18,https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80&auto=format&fit=crop
+Johnson Baby Powder,Talc,Johnson's Baby,J&J,Baby Care,185,167,30,bottle,18,https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=400&q=80&auto=format&fit=crop
+Johnson Baby Oil,Mineral Oil,Johnson's Baby,J&J,Baby Care,195,175,25,bottle,18,https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=400&q=80&auto=format&fit=crop
+Johnson Baby Shampoo,Baby Shampoo,Johnson's Baby,J&J,Baby Care,165,148,30,bottle,18,https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=400&q=80&auto=format&fit=crop
+Pampers Diapers S,Baby Diapers,Pampers,P&G,Baby Care,350,315,20,pack,18,https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=400&q=80&auto=format&fit=crop
+Cerelac Stage 1,Baby Cereal,Cerelac,Nestle,Baby Care,235,212,15,box,18,https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=400&q=80&auto=format&fit=crop
+Neopeptine Drops,Fungal Diastase,Neopeptine,Raptakos,Baby Care,65,58,40,bottle,12,https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=400&q=80&auto=format&fit=crop
+Gripe Water,Dill Seed Oil,Woodward's,GSK,Baby Care,85,76,35,bottle,12,https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=400&q=80&auto=format&fit=crop
+Colicaid Drops,Simethicone,Meyer,Meyer,Baby Care,75,68,30,bottle,12,https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=400&q=80&auto=format&fit=crop
+Drotin DS,Drotaverine,Drotin,FDC,Tablets,55,50,80,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Meftal Spas,Mefenamic Acid,Meftal,Blue Cross,Tablets,48,43,90,strip,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Buscopan,Hyoscine,Buscopan,Boehringer,Tablets,65,58,70,strip,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Cyclopam,Dicyclomine,Cyclopam,Indoco,Tablets,38,34,100,strip,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+ENO Sachet,Fruit Salt,ENO,GSK,Supplements,8,7,200,sachet,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Hajmola,Digestive Candy,Hajmola,Dabur,Supplements,5,5,300,piece,5,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Pudin Hara,Peppermint Oil,Pudin Hara,Dabur,Syrups,45,40,60,bottle,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Digene Gel,Aluminium Hydroxide,Digene,Abbott,Syrups,85,76,45,bottle,12,https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=400&q=80&auto=format&fit=crop
+Gelusil MPS,Magaldrate,Gelusil,Pfizer,Syrups,75,68,50,bottle,12,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Lactulose Syrup,Lactulose,Duphalac,Abbott,Syrups,185,167,25,bottle,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Cremaffin,Liquid Paraffin,Cremaffin,Abbott,Syrups,145,130,30,bottle,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Isabgol Husk,Psyllium,Sat Isabgol,Dabur,Supplements,85,76,40,box,5,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Chyawanprash,Herbal Jam,Chyawanprash,Dabur,Supplements,275,248,20,box,5,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Ashwagandha 500mg,Withania Somnifera,Himalaya,Himalaya,Supplements,195,175,30,bottle,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Triphala Tablets,Triphala,Triphala,Patanjali,Tablets,65,58,50,bottle,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Neem Capsules,Neem Extract,Himalaya,Himalaya,Supplements,145,130,35,bottle,5,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Tulsi Drops,Tulsi Extract,Tulsi,Dabur,Drops,95,85,40,bottle,5,https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&q=80&auto=format&fit=crop
+Eye Drops Refresh,Carboxymethylcellulose,Refresh,Allergan,Drops,185,167,30,bottle,12,https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&q=80&auto=format&fit=crop
+Cipla Eye Drops,Ciprofloxacin,Ciplox-D,Cipla,Drops,65,58,50,bottle,12,https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80&auto=format&fit=crop
+Otrivin Nasal,Xylometazoline,Otrivin,Novartis,Drops,85,76,45,bottle,12,https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&q=80&auto=format&fit=crop
+Nasivion Drops,Oxymetazoline,Nasivion,Merck,Drops,75,68,40,bottle,12,https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80&auto=format&fit=crop
+Betnesol Ear Drops,Betamethasone,Betnesol,GSK,Drops,55,50,35,bottle,12,https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&q=80&auto=format&fit=crop
+Ear Drops Waxsol,Docusate Sodium,Waxsol,Napp,Drops,65,58,30,bottle,12,https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80&auto=format&fit=crop
+Hand Sanitizer 100ml,Ethanol,Dettol,Reckitt,Personal Care,65,58,50,bottle,18,https://images.unsplash.com/photo-1584017911766-d2d2d7e0c85a?w=400&q=80&auto=format&fit=crop
+Hand Sanitizer 500ml,Ethanol,Lifebuoy,HUL,Personal Care,145,130,30,bottle,18,https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80&auto=format&fit=crop
+N95 Mask,Particulate Respirator,3M,3M,Personal Care,95,85,100,piece,5,https://images.unsplash.com/photo-1584017911766-d2d2d7e0c85a?w=400&q=80&auto=format&fit=crop
+Surgical Mask Box,Surgical Mask,Meril,Meril,Personal Care,55,50,80,box,5,https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80&auto=format&fit=crop
+Gloves Latex M,Examination Gloves,Kimberly,Kimberly,Personal Care,185,167,40,box,5,https://images.unsplash.com/photo-1584017911766-d2d2d7e0c85a?w=400&q=80&auto=format&fit=crop
+Insulin Syringe 1ml,Insulin Syringe,BD,BD Medical,Healthcare Devices,8,7,500,piece,5,https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=400&q=80&auto=format&fit=crop
+Syringe 5ml,Disposable Syringe,Dispovan,HLL,Healthcare Devices,5,4,500,piece,5,https://images.unsplash.com/photo-1579154204601-01588f351e67?w=400&q=80&auto=format&fit=crop
+IV Cannula 20G,IV Cannula,BD,BD Medical,Healthcare Devices,22,20,100,piece,5,https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=400&q=80&auto=format&fit=crop
+Urine Bag,Urine Drainage Bag,Romsons,Romsons,Healthcare Devices,45,40,30,piece,5,https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&q=80&auto=format&fit=crop
+Foley Catheter 14Fr,Foley Catheter,Romsons,Romsons,Healthcare Devices,55,50,25,piece,5,https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&q=80&auto=format&fit=crop
+Stomach Tube,Ryle's Tube,Romsons,Romsons,Healthcare Devices,35,32,30,piece,5,https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?w=400&q=80&auto=format&fit=crop
+Bournvita 500g,Malt Extract,Bournvita,Cadbury,Supplements,320,288,25,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Bournvita 1kg,Malt Extract,Bournvita,Cadbury,Supplements,580,522,15,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Horlicks 500g,Malted Milk,Horlicks,GSK,Supplements,295,266,20,box,18,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Horlicks 1kg,Malted Milk,Horlicks,GSK,Supplements,545,490,12,box,18,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+D-Protin Chocolate,Protein Supplement,D-Protin,Fulford,Supplements,650,585,15,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+D-Protin Vanilla,Protein Supplement,D-Protin,Fulford,Supplements,650,585,15,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Complan Royale,Protein Supplement,Complan,Heinz,Supplements,420,378,18,box,18,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Protinex Original,Protein Supplement,Protinex,Danone,Supplements,595,536,15,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Protinex Diabetes,Protein Supplement,Protinex,Danone,Supplements,650,585,12,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Ensure Vanilla 400g,Whey Protein,Ensure,Abbott,Supplements,850,765,10,box,18,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Pediasure Vanilla,Nutritional Supplement,Pediasure,Abbott,Supplements,750,675,12,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Pediasure Chocolate,Nutritional Supplement,Pediasure,Abbott,Supplements,750,675,12,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Whey Protein Gold,Whey Protein,Optimum Nutrition,ON,Supplements,2500,2250,8,box,18,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+MuscleBlaze Whey,Whey Protein,MuscleBlaze,MuscleBlaze,Supplements,1800,1620,10,box,18,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Revital H,Multivitamin,Revital,Sun Pharma,Supplements,350,315,20,box,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Revital H Woman,Multivitamin,Revital,Sun Pharma,Supplements,380,342,18,box,12,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
+Centrum Silver,Multivitamin,Centrum,Pfizer,Supplements,595,536,15,box,12,https://images.unsplash.com/photo-1550572017-edd951b55104?w=400&q=80&auto=format&fit=crop
+Himalaya Liv 52,Liver Tonic,Liv 52,Himalaya,Supplements,145,130,30,bottle,5,https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80&auto=format&fit=crop
+Dabur Chyawanprash,Herbal Supplement,Chyawanprash,Dabur,Supplements,235,212,25,box,5,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80&auto=format&fit=crop
+Patanjali Ashvagandha,Ashwagandha,Patanjali,Patanjali,Supplements,120,108,30,box,5,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80&auto=format&fit=crop
