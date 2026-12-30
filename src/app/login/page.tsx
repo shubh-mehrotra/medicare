@@ -23,9 +23,40 @@ function LoginForm() {
     if (error) {
       setError(error.message)
       setLoading(false)
-    } else {
-      window.location.href = redirectTo
+      return
     }
+
+    // Fetch role and redirect accordingly
+    const { data: { user } } = await supabase.auth.getUser()
+    if (user) {
+      const { data: appUser } = await supabase
+        .from('users')
+        .select('role, pharmacy_id')
+        .eq('id', user.id)
+        .single()
+
+      if (appUser?.role === 'platform_admin') {
+        window.location.href = '/admin'
+        return
+      }
+
+      if (appUser?.pharmacy_id) {
+        const { data: pharmacy } = await supabase
+          .from('pharmacies')
+          .select('slug')
+          .eq('id', appUser.pharmacy_id)
+          .single()
+        if (pharmacy) {
+          window.location.href = appUser.role === 'staff'
+            ? `/shop/${pharmacy.slug}/pos`
+            : `/shop/${pharmacy.slug}/admin`
+          return
+        }
+      }
+    }
+
+    // Fallback to redirectTo or admin
+    window.location.href = redirectTo
   }
 
   return (

@@ -94,6 +94,19 @@ create table inventory_movements (
   created_by text
 );
 
+-- Users (roles + pharmacy assignment)
+create table users (
+  id uuid primary key references auth.users(id) on delete cascade,
+  role text not null check (role in ('platform_admin', 'pharmacy_owner', 'pharmacist', 'staff')),
+  pharmacy_id uuid references pharmacies(id) on delete cascade,
+  name text,
+  email text,
+  created_at timestamptz default now()
+);
+
+alter table users enable row level security;
+create policy "Allow all on users" on users for all using (true) with check (true);
+
 -- Platform settings (global flags)
 create table platform_settings (
   key text primary key,

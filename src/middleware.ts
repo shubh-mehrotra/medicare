@@ -1,12 +1,21 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextRequest, NextResponse } from 'next/server'
 
-const PROTECTED = ['/admin', '/shop']
-
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
 
-  const isProtected = PROTECTED.some(p => pathname.startsWith(p))
+  // Public routes — no auth needed
+  const isPublicShop = pathname.startsWith('/shop') &&
+    !pathname.includes('/admin') &&
+    !pathname.includes('/pos') &&
+    !pathname.includes('/sales') &&
+    !pathname.includes('/reports')
+
+  if (isPublicShop || pathname === '/' || pathname.startsWith('/login')) {
+    return NextResponse.next()
+  }
+
+  const isProtected = pathname.startsWith('/admin') || pathname.startsWith('/shop')
   if (!isProtected) return NextResponse.next()
 
   let response = NextResponse.next({ request })
@@ -34,14 +43,54 @@ export async function middleware(request: NextRequest) {
     return NextResponse.redirect(loginUrl)
   }
 
-  // Public shop pages don't require login — only admin sub-paths
-  if (pathname.startsWith('/shop') && !pathname.includes('/admin') && !pathname.includes('/pos') && !pathname.includes('/sales') && !pathname.includes('/reports')) {
-    return response
+  // Fetch role from users table
+  const { data: appUser } = await supabase
+    .from('users')
+    .select('role, pharmacy_id')
+    .eq('id', user.id)
+    .single()
+
+  // No role assigned yet — allow through (handle in page)
+  if (!appUser) return response
+
+  const { role, pharmacy_id } = appUser
+
+  // Platform admin trying to access pharmacy routes — allow
+  if (role === 'platform_admin') return response
+
+  // Non-admin trying to access /admin — redirect to their pharmacy
+  if (pathname.startsWith('/admin')) {
+    if (!pharmacy_id) return NextResponse.redirect(new URL('/login', request.url))
+    const { data: pharmacy } = await supabase
+      .from('pharmacies')
+      .select('slug')
+      .eq('id', pharmacy_id)
+      .single()
+    if (pharmacy) return NextResponse.redirect(new URL(`/shop/${pharmacy.slug}/admin`, request.url))
+    return NextResponse.redirect(new URL('/login', request.url))
+  }
+
+  // Staff roles — restrict to their pharmacy only
+  if (pharmacy_id && pathname.startsWith('/shop')) {
+    const { data: pharmacy } = await supabase
+      .from('pharmacies')
+      .select('slug')
+      .eq('id', pharmacy_id)
+      .single()
+
+    if (pharmacy && !pathname.startsWith(`/shop/${pharmacy.slug}`)) {
+      return NextResponse.redirect(new URL(`/shop/${pharmacy.slug}/admin`, request.url))
+    }
+
+    // Staff can only access POS
+    if (role === 'staff' && pharmacy && !pathname.includes('/pos')) {
+      return NextResponse.redirect(new URL(`/shop/${pharmacy.slug}/pos`, request.url))
+    }
   }
 
   return response
 }
 
 export const config = {
-  matcher: ['/admin/:path*', '/shop/:path*'],
+  matcher: ['/admin/:path*', '/shop/:path*', '/login'],
 }

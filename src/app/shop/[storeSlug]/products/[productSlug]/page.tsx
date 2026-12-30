@@ -12,7 +12,15 @@ export async function generateMetadata({ params }: { params: Promise<{ storeSlug
   if (!pharmacy) return {}
   const product = await ProductRepository.getBySlug(pharmacy.id, productSlug)
   if (!product) return {}
-  return { title: `${product.name} — ${pharmacy.name}`, description: product.description || `${product.name} available at ${pharmacy.name}` }
+  const title = `${product.name} — ${pharmacy.name}`
+  const description = product.description || `${product.name} (${product.generic_name || product.category}) available at ${pharmacy.name}, ${pharmacy.city}. MRP ₹${product.mrp}.`
+  const image = product.image_url || 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=1200&h=630&q=80&auto=format&fit=crop'
+  return {
+    title,
+    description,
+    openGraph: { title, description, type: 'website', images: [{ url: image, width: 1200, height: 630, alt: product.name }] },
+    twitter: { card: 'summary_large_image', title, description, images: [image] },
+  }
 }
 
 export default async function ProductDetailPage({ params }: { params: Promise<{ storeSlug: string; productSlug: string }> }) {

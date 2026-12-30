@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { Card } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { useToast } from '@/components/ui/toast'
-import { ExternalLink } from 'lucide-react'
+import { ExternalLink, LogOut } from 'lucide-react'
 import { PharmacyRepository } from '@/lib/repositories/pharmacy.repository'
 import { ThemePicker } from '@/components/pharmacy/ThemePicker'
 import type { Pharmacy } from '@/types'
@@ -79,11 +79,28 @@ export default function SettingsPage() {
         </div>
       </Card>
 
-      <Card>
+      <Card className="mb-4">
         <h3 className="text-sm font-semibold text-slate-900 mb-4 pb-3 border-b border-slate-100">Account Information</h3>
         <div className="space-y-2 text-sm">
           <div className="flex justify-between"><span className="text-slate-500">Pharmacy ID</span><span className="font-mono text-xs text-slate-700">{pharmacy.id}</span></div>
           <div className="flex justify-between"><span className="text-slate-500">Slug</span><span className="text-slate-700">{pharmacy.slug}</span></div>
+        </div>
+      </Card>
+
+      <Card>
+        <h3 className="text-sm font-semibold text-slate-900 mb-4 pb-3 border-b border-slate-100">Account</h3>
+        <div className="flex items-center justify-between">
+          <div>
+            <p className="text-sm font-medium text-slate-900">Sign out</p>
+            <p className="text-xs text-slate-500 mt-0.5">Sign out of your pharmacy account</p>
+          </div>
+          <Button variant="danger" size="sm" onClick={async () => {
+            const { createClient } = await import('@/lib/supabase/client')
+            await createClient().auth.signOut()
+            window.location.href = '/login'
+          }}>
+            <LogOut className="h-3.5 w-3.5" />Sign Out
+          </Button>
         </div>
       </Card>
     </div>

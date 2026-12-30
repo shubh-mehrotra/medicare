@@ -2,17 +2,20 @@
 import { useEffect, useState } from 'react'
 import { useParams, useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { ArrowLeft, Edit, ExternalLink } from 'lucide-react'
+import { ArrowLeft, Edit, ExternalLink, Plus, Users, Trash2 } from 'lucide-react'
 import { Card } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
+import { Modal, ConfirmDialog } from '@/components/ui/modal'
 import { Input } from '@/components/ui/input'
 import { Select } from '@/components/ui/select'
+import { UserRepository, AppUser } from '@/lib/repositories/user.repository'
 import { useToast } from '@/components/ui/toast'
 import { PharmacyRepository } from '@/lib/repositories/pharmacy.repository'
 import { formatDate } from '@/lib/utils/format'
 import type { Pharmacy } from '@/types'
 import { DEFAULT_PHARMACY_FEATURES, type PharmacyFeatures } from '@/types'
+
 
 export default function PharmacyDetailPage() {
   const { id } = useParams<{ id: string }>()
@@ -151,6 +154,9 @@ export default function PharmacyDetailPage() {
           <div className="lg:col-span-2">
             <FeatureControls pharmacy={pharmacy} onSave={updated => setPharmacy(updated)} />
           </div>
+          <div className="lg:col-span-2">
+            <PharmacyUsers pharmacyId={pharmacy.id} />
+          </div>
         </div>
       )}
     </div>
@@ -203,6 +209,115 @@ function FeatureControls({ pharmacy, onSave }: { pharmacy: Pharmacy; onSave: (p:
           </div>
         ))}
       </div>
+    </Card>
+  )
+}
+
+const ROLES = [
+  { value: 'pharmacy_owner', label: 'Pharmacy Owner' },
+  { value: 'pharmacist', label: 'Pharmacist' },
+  { value: 'staff', label: 'Staff / Cashier' },
+]
+
+function PharmacyUsers({ pharmacyId }: { pharmacyId: string }) {
+  const { toast } = useToast()
+  const [users, setUsers] = useState<AppUser[]>([])
+  const [open, setOpen] = useState(false)
+  const [form, setForm] = useState({ name: '', email: '', password: '', role: 'pharmacy_owner' })
+  const [saving, setSaving] = useState(false)
+
+  useEffect(() => {
+    UserRepository.getByPharmacy(pharmacyId).then(setUsers)
+  }, [pharmacyId])
+
+  const createUser = async () => {
+    if (!form.email || !form.password) return toast('Email and password required', 'error')
+    setSaving(true)
+    try {
+      const res = await fetch('/api/users/create', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...form, pharmacy_id: pharmacyId }),
+      })
+      const data = await res.json()
+      if (!res.ok) throw new Error(data.error)
+      await UserRepository.getByPharmacy(pharmacyId).then(setUsers)
+      setOpen(false)
+      setForm({ name: '', email: '', password: '', role: 'pharmacy_owner' })
+      toast('User created successfully')
+    } catch (e: any) {
+      toast(e.message || 'Failed to create user', 'error')
+    } finally { setSaving(false) }
+  }
+
+  const removeUser = async (id: string) => {
+    await UserRepository.delete(id)
+    setUsers(u => u.filter(x => x.id !== id))
+    toast('User removed')
+  }
+
+  const roleLabel: Record<string, string> = {
+    pharmacy_owner: 'Owner',
+    pharmacist: 'Pharmacist',
+    staff: 'Staff',
+    platform_admin: 'Admin',
+  }
+
+  return (
+    <Card>
+      <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+        <div className="flex items-center gap-2">
+          <Users className="h-4 w-4 text-slate-500" />
+          <h3 className="text-sm font-semibold text-slate-900">Staff Accounts</h3>
+        </div>
+        <Button size="sm" onClick={() => setOpen(true)}><Plus className="h-3.5 w-3.5" />Add User</Button>
+      </div>
+
+      {users.length === 0 ? (
+        <p className="text-sm text-slate-400 py-4 text-center">No staff accounts yet</p>
+      ) : (
+        <div className="space-y-2">
+          {users.map(u => (
+            <div key={u.id} className="flex items-center gap-3 py-2 border-b border-slate-50 last:border-0">
+              <div className="h-8 w-8 rounded-full bg-teal-100 flex items-center justify-center font-bold text-teal-700 text-sm shrink-0">
+                {(u.name || u.email || '?').charAt(0).toUpperCase()}
+              </div>
+              <div className="flex-1 min-w-0">
+                <p className="text-sm font-medium text-slate-900">{u.name || '—'}</p>
+                <p className="text-xs text-slate-400">{u.email}</p>
+              </div>
+              <Badge variant="outline">{roleLabel[u.role]}</Badge>
+              <button onClick={() => removeUser(u.id)} className="p-1.5 rounded-lg hover:bg-red-50 text-slate-400 hover:text-red-500">
+                <Trash2 className="h-3.5 w-3.5" />
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
+
+      <Modal open={open} onClose={() => setOpen(false)} title="Add Staff Account" size="sm">
+        <div className="space-y-4">
+          <Input label="Full Name" value={form.name} onChange={e => setForm(f => ({ ...f, name: e.target.value }))} placeholder="e.g. Ramesh Kumar" />
+          <Input label="Email *" type="email" value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} />
+          <Input label="Password *" type="password" value={form.password} onChange={e => setForm(f => ({ ...f, password: e.target.value }))} hint="Minimum 6 characters" />
+          <div>
+            <label className="block text-sm font-medium text-slate-700 mb-1">Role</label>
+            <select className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-teal-500 focus:outline-none"
+              value={form.role} onChange={e => setForm(f => ({ ...f, role: e.target.value }))}>
+              {ROLES.map(r => <option key={r.value} value={r.value}>{r.label}</option>)}
+            </select>
+            <p className="text-xs text-slate-400 mt-1">
+              {form.role === 'pharmacy_owner' && 'Full access to pharmacy dashboard'}
+              {form.role === 'pharmacist' && 'Access to POS, inventory and products'}
+              {form.role === 'staff' && 'POS billing only'}
+            </p>
+          </div>
+          <div className="flex gap-3 pt-2">
+            <Button variant="outline" className="flex-1" onClick={() => setOpen(false)}>Cancel</Button>
+            <Button className="flex-1" loading={saving} onClick={createUser}>Create Account</Button>
+          </div>
+        </div>
+      </Modal>
     </Card>
   )
 }

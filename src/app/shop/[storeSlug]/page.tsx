@@ -12,10 +12,33 @@ export async function generateMetadata({ params }: { params: Promise<{ storeSlug
   const { storeSlug } = await params
   const pharmacy = await PharmacyRepository.getBySlug(storeSlug)
   if (!pharmacy) return {}
+
+  const title = `${pharmacy.name} — ${pharmacy.city}, ${pharmacy.state}`
+  const description = pharmacy.about
+    || `${pharmacy.name} is a licensed pharmacy in ${pharmacy.city}, ${pharmacy.district}, ${pharmacy.state}. Contact us at ${pharmacy.phone}.`
+
   return {
-    title: `${pharmacy.name} — ${pharmacy.city}`,
-    description: `${pharmacy.name} in ${pharmacy.city}, ${pharmacy.district}. Contact: ${pharmacy.phone}`,
-    openGraph: { title: pharmacy.name, description: `Pharmacy in ${pharmacy.city}` },
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      type: 'website',
+      images: [
+        {
+          url: 'https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=1200&h=630&q=80&auto=format&fit=crop',
+          width: 1200,
+          height: 630,
+          alt: pharmacy.name,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=1200&h=630&q=80&auto=format&fit=crop'],
+    },
   }
 }
 
